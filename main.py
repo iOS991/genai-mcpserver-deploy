@@ -99,5 +99,7 @@ def estimate_resolution_time(priority: str) -> str:
         return "2 business days"
 
 if __name__=="__main__":
-    mcp.run() # For local development, run the MCP server on http://localhost:8000
+    # mcp.run() # For local development, run the MCP server on http://localhost:8000
+    mcp.run(transport="http", host="0.0.0.0", port=8080) # For production deployment, run the MCP server on http://<host>:8080
+
 
